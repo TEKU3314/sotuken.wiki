@@ -2,10 +2,27 @@
 
 　※自分が作成した仮想環境を覚えていない場合、『conda info -e 』で仮想環境の確認をする
 
-〇『conda install django』でdjangoをインストールする
-
 〇https://www.enterprisedb.com/downloads/postgres-postgresql-downloadsにアクセスし、
 　Windows x86-64の最新版のpostgresqlをインストールする
 
 〇postgresqlのインストーラを開き、インストールする
 　※パスワードは、sotukenにする
+
+〇pipコマンドをインストールする
+　conda install pip
+
+〇インストールしたpostgresqlのバージョンを確認する
+  psql --version
+
+〇ドライバをインストールする
+　pip install psycopg2-binary
+
+〇djangoをインストールする
+  pip install django
+
+〇インストールしたパッケージを確認する
+　conda list
+
+postgresql、ドライバ、djnagoがインストールできたことを確認できた場合、ミッション完了！
+
+※パッケージの依存性が原因でインストールできない場合は、仮想環境を作り直す
