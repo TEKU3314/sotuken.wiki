@@ -11,14 +11,17 @@
 〇pipコマンドをインストールする
 　conda install pip
 
-〇インストールしたpostgresqlのバージョンを確認する
-  psql --version
-
 〇ドライバをインストールする
 　pip install psycopg2-binary
 
 〇djangoをインストールする
   pip install django
+
+〇condaプロントにpostgresqlをインストールする
+  conda install postgresql
+
+〇インストールしたpostgresqlのバージョンを確認する
+  psql --version
 
 〇インストールしたパッケージを確認する
 　conda list
