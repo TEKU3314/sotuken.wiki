@@ -17,7 +17,10 @@
 
 〇リモートリポジトリにpushする
 　git add .
+
   git commit -m 'メッセージ内容'
+
   git push origin 自分のブランチ
+
 ※mainには絶対にpushしない！！！
 　
