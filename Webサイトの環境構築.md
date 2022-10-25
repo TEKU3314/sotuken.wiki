@@ -14,6 +14,19 @@
 〇ドライバをインストールする
 　pip install psycopg2-binary
 
+〇PostgreSQLにログインする
+　psql -U postges
+  ※パスワードは『sotuken』
+
+〇データベースの作成
+  create database aichan;
+
+〇データベースが生成されたか確認する
+  \l
+
+〇PostgreSQLからログアウトする
+　\q
+
 〇djangoをインストールする
   pip install django
 
