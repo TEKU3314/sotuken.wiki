@@ -24,5 +24,19 @@
 〇pushする
   git push origin 自分のブランチ
 
+-------------------------------------------------------------------------------------
 
+〇githubを開いて、アクセストークンを設定する
+右上のアイコン　→　Developer settings　→　Personal acess tokens →　Token(classic)
+→右上のgenerate token(classic)
+
+Noteに適当な文字を入力し、repoに☑を入れ、アクセストーンを生成する
+★★★この際に、アクセストークンをコピーして控えておく★★★
+
+〇clone用のURLを生成する
+https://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@github.com/TEKU3314/sotuken.git
+※ghp_xxxxxxxxxxxxxxxxxxは先程控えたアクセストークン
+
+〇クローンする
+git　clone　https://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@github.com/TEKU3314/sotuken.git
 　
