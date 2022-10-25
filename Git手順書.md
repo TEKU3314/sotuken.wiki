@@ -15,13 +15,14 @@
 〇ブランチを確認する
 　git branch
 
-〇リモートリポジトリにpushする
-
+〇addする
 　git add .
 
-  git commit -m 'メッセージ内容'
+〇コミットする
+　git commit -m 'メッセージ内容'
 
+〇pushする
   git push origin 自分のブランチ
 
-※mainには絶対にpushしない！！！
+
 　
