@@ -10,6 +10,9 @@
 
 〇condaプロント内で、postgresqlをインストールする
   conda install postgresql
+
+〇インストールしたpostgresqlのバージョンを確認する
+  psql --version
  
 〇pipコマンドをインストールする
 　conda install pip
@@ -32,12 +35,6 @@
 
 〇djangoをインストールする
   pip install django
-
-〇condaプロントにpostgresqlをインストールする
-  conda install postgresql
-
-〇インストールしたpostgresqlのバージョンを確認する
-  psql --version
 
 〇インストールしたパッケージを確認する
 　conda list
