@@ -16,6 +16,7 @@
 　git branch
 
 〇リモートリポジトリにpushする
+
 　git add .
 
   git commit -m 'メッセージ内容'
