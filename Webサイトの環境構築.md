@@ -42,3 +42,10 @@
 postgresql、ドライバ、djnagoがインストールできたことを確認できた場合、ミッション完了！
 
 ※パッケージの依存性が原因でインストールできない場合は、仮想環境を作り直す
+
+〇GitHubからmainブランチをpullする
+ git pull origin main
+
+〇condaプロントで、sotuken/aichanまで移動し、python manage.py runserverでローカルサーバを動かす
+
+〇ブラウザでhttp://127.0.0.1:8000にアクセスし、index.htmlが表示されるか確認する
