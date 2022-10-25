@@ -8,6 +8,9 @@
 〇postgresqlのインストーラを開き、インストールする
 　※パスワードは、sotukenにする
 
+〇condaプロント内で、postgresqlをインストールする
+  conda install postgresql
+ 
 〇pipコマンドをインストールする
 　conda install pip
 
