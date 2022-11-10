@@ -21,7 +21,7 @@
 　pip install psycopg2-binary
 
 〇PostgreSQLにログインする
-　psql -U postges
+　psql -U postgres
   ※パスワードは『sotuken』
 
 〇データベースの作成
