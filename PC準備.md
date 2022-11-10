@@ -1,6 +1,6 @@
 〇GitHubのsotukenプロジェクトを開く
 
-〇Ubuntsを開き、cd /mnt/c/Users/r4a1/Documetns/sotuken でsotukenフォルダを開く
+〇Ubuntsを開き、cd /mnt/c/Users/r4a1/Documents/sotuken でsotukenフォルダを開く
 
 〇vscodeを開く
 
