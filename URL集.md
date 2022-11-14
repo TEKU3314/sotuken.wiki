@@ -11,3 +11,9 @@ https://qiita.com/kohga/items/dccf135b0af395f69144
 
 〇動くWebサイト
 https://coco-factory.jp/ugokuweb/
+
+〇cssでローディング画面を表示させる
+https://www.benricho.org/loading_images/index.html#How_to_use
+
+〇おしゃれなローディング画面を表示させる
+https://deshinon.com/2019/03/03/simple-oshare-loading-kopipe/
