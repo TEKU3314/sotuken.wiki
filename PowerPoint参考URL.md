@@ -8,4 +8,7 @@
 〇画像修正に使用している技術
 
 
+・https://di-acc2.com/programming/python/18853/
+
+
 
